@@ -1,6 +1,6 @@
-# CPU-only PyTorch wheels (much smaller/faster to build). Remove the next line if you use a GPU Space.
---extra-index-url https://download.pytorch.org/whl/cpu
-torch
+# NOTE: do NOT use the CPU-only --extra-index-url line on ZeroGPU: the Space needs the normal CUDA build of torch.
+# ZeroGPU only supports certain torch versions; 2.5.1 is a safe choice.
+torch==2.5.1
 monai
 nibabel
 numpy
@@ -8,4 +8,4 @@ scipy
 matplotlib
 safetensors
 huggingface_hub
-streamlit
+# gradio and spaces are provided by the Space itself (sdk: gradio). For local testing: pip install gradio
