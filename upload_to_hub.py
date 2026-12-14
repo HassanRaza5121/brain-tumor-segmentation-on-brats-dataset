@@ -95,7 +95,7 @@ if args.space_repo:
     ex_src, ex_dst = os.path.join(args.export_dir, "examples"), os.path.join(args.space_dir, "examples")
     if os.path.isdir(ex_src):
         shutil.copytree(ex_src, ex_dst, dirs_exist_ok=True)
-    create_repo(args.space_repo, repo_type="space", space_sdk="streamlit", exist_ok=True, private=args.private)
+    create_repo(args.space_repo, repo_type="space", space_sdk="gradio", exist_ok=True, private=args.private)
     api.upload_folder(folder_path=args.space_dir, repo_id=args.space_repo, repo_type="space",
                       ignore_patterns=["__pycache__/*", "*.pyc"])
     try:
