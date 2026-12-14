@@ -1,0 +1,11 @@
+# CPU-only PyTorch wheels (much smaller/faster to build). Remove the next line if you use a GPU Space.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+monai
+nibabel
+numpy
+scipy
+matplotlib
+safetensors
+huggingface_hub
+streamlit
